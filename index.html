@@ -13,11 +13,21 @@
 /* Accueil prestige et bande d'annonces sur fond blanc */
 .home-intro{background:linear-gradient(135deg,#071a36,#143b69);color:#fff;border-radius:18px;padding:22px 20px;margin-bottom:16px;box-shadow:0 12px 30px #071a3622}
 .home-intro h2{color:#fff;margin:6px 0;font-size:clamp(23px,5vw,31px)}.home-intro p{font-size:14px;margin:5px 0 0;color:#e6edf7}.home-intro .eyebrow{color:#f2d38d}
-.ticker-shell{background:#fff;border:1px solid #e5e9ef;border-left:5px solid #b88d3e;border-radius:14px;margin:0 0 16px;box-shadow:0 5px 20px #081e3d0a;overflow:hidden}
-.ticker-head{display:flex;align-items:center;gap:12px;padding:10px 14px;border-bottom:1px solid #edf0f5}.ticker-head strong{color:#081e3d;font-size:13px;white-space:nowrap}.ticker-head span{font-size:11px;color:#66758a}
-.ticker-window{overflow:hidden;position:relative;mask-image:linear-gradient(to right,transparent,#000 3%,#000 97%,transparent)}.ticker-track{display:flex;gap:32px;width:max-content;padding:13px 0;animation:programmes-defilent 38s linear infinite}.ticker-window:hover .ticker-track,.ticker-window:focus-within .ticker-track{animation-play-state:paused}.ticker-item{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;font-size:13px;color:#132c4d;font-weight:600}.ticker-item b{color:#a47c37;font-weight:800}.ticker-item::after{content:'◆';font-size:8px;color:#c49b4b;margin-left:19px}@keyframes programmes-defilent{to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.ticker-track{animation:none;flex-wrap:wrap;width:auto;padding:12px;gap:12px}.ticker-item{white-space:normal}}
+/* Bande premium : grande typographie, contraste fort et horaires en cartouches */
+.ticker-shell{background:#fff;border:2px solid #c49a48;border-radius:18px;margin:0 0 19px;box-shadow:0 10px 30px #081e3d20;overflow:hidden}
+.ticker-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 17px;background:#fff;border-bottom:2px solid #e9d4a8}
+.ticker-head strong{color:#081e3d;font-size:clamp(15px,3.7vw,19px);font-weight:900;letter-spacing:.35px;line-height:1.25}
+.ticker-head span{background:#081e3d;color:#fff;border-radius:30px;padding:7px 11px;font-size:12px;font-weight:800;text-align:center;line-height:1.3}
+.ticker-window{overflow:hidden;position:relative;background:linear-gradient(180deg,#fff 0%,#fffaf0 100%)}
+.ticker-track{display:flex;align-items:center;gap:14px;width:max-content;padding:15px 14px;animation:programmes-defilent 48s linear infinite;will-change:transform}
+.ticker-window:hover .ticker-track,.ticker-window:focus-within .ticker-track{animation-play-state:paused}
+.ticker-item{display:inline-flex;align-items:center;gap:11px;white-space:nowrap;font-size:clamp(15px,3.6vw,18px);color:#081e3d;font-weight:800;background:#fff;border:1px solid #d8e0eb;border-radius:13px;padding:12px 16px;box-shadow:0 3px 10px #081e3d12;line-height:1.4}
+.ticker-item b{color:#081e3d;background:#f5d57c;border:1px solid #d9aa40;border-radius:8px;padding:7px 9px;font-size:13px;font-weight:900;letter-spacing:.2px}
+.ticker-item::after{content:none}
+@keyframes programmes-defilent{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none;flex-wrap:wrap;width:auto;padding:12px;gap:12px}.ticker-item{white-space:normal}}
 .home-program{border:1px solid #e2e7ef;border-radius:17px;background:#fff;padding:19px;margin-bottom:16px}.home-program .week-tag{margin-bottom:6px}.home-program h2{margin-bottom:12px}.home-program .poster{box-shadow:0 6px 20px #071a3618}.home-program .poster-link{border-radius:12px;overflow:hidden}.home-program .actions{margin-top:13px}.home-program .btn{min-width:140px}.home-program .muted{margin:8px 0}.home-program .poster-missing{padding:14px;background:#f7f8fb;border:1px dashed #d5dce6;border-radius:10px}
-@media(max-width:460px){.ticker-head{display:block}.ticker-head span{display:block}.ticker-track{animation-duration:45s}.home-intro{padding:19px 16px}}
+@media(max-width:460px){.ticker-head{flex-direction:column;align-items:flex-start;gap:8px}.ticker-head span{font-size:11px}.ticker-track{animation-duration:52s}.home-intro{padding:19px 16px}}
 </style>
 </head>
 <body>
@@ -27,7 +37,7 @@
 <section id="page-accueil" class="page active">
  <div class="photo-wrap"><img src="./IMG_20261028_044943_995.jpg" alt="Photo officielle du Pasteur Gilles Landry LOGON et de son épouse" fetchpriority="high" loading="eager"><div class="photo-caption">Pasteur Gilles Landry LOGON et son épouse<small>PAROLES ET LUMIÈRE</small></div></div>
  <div class="home-intro"><div class="eyebrow">LIRE • COMPRENDRE • GRANDIR • IMPACTER</div><h2>Bienvenue dans Paroles et Lumière</h2><p>La Parole de Dieu pour éclairer nos vies. Retrouvez chaque semaine nos commentaires bibliques à 14h et nos enseignements pratiques à 23h GMT.</p></div>
- <aside class="ticker-shell" aria-label="Bande déroulante des programmes de la semaine"><div class="ticker-head"><strong>À L'AFFICHE CETTE SEMAINE</strong><span>7–11 décembre 2026 • 14h et 23h GMT</span></div><div class="ticker-window"><div class="ticker-track" aria-label="Lundi : Lévitique 25 et 26, la foi éprouvée. Mercredi : Lévitique 27, garder la foi. Vendredi : Nombres 1 et 2, transformer les épreuves en témoignages.">
+ <aside class="ticker-shell" aria-label="Bande déroulante des programmes de la semaine"><div class="ticker-head"><strong>PROGRAMMES DE LA SEMAINE</strong><span>7–11 décembre 2026 • 14h et 23h GMT</span></div><div class="ticker-window"><div class="ticker-track" aria-label="Lundi : Lévitique 25 et 26, la foi éprouvée. Mercredi : Lévitique 27, garder la foi. Vendredi : Nombres 1 et 2, transformer les épreuves en témoignages.">
  <span class="ticker-item"><b>LUNDI 7 • 14H</b> Lévitique 25 et 26</span><span class="ticker-item"><b>23H</b> Pourquoi notre foi est-elle éprouvée ?</span><span class="ticker-item"><b>MERCREDI 9 • 14H</b> Lévitique 27</span><span class="ticker-item"><b>23H</b> Garder la foi lorsque Dieu semble silencieux</span><span class="ticker-item"><b>VENDREDI 11 • 14H</b> Nombres 1 et 2</span><span class="ticker-item"><b>23H</b> Transformer ses épreuves en témoignages de victoire</span>
  <span class="ticker-item" aria-hidden="true"><b>LUNDI 7 • 14H</b> Lévitique 25 et 26</span><span class="ticker-item" aria-hidden="true"><b>23H</b> Pourquoi notre foi est-elle éprouvée ?</span><span class="ticker-item" aria-hidden="true"><b>MERCREDI 9 • 14H</b> Lévitique 27</span><span class="ticker-item" aria-hidden="true"><b>23H</b> Garder la foi lorsque Dieu semble silencieux</span><span class="ticker-item" aria-hidden="true"><b>VENDREDI 11 • 14H</b> Nombres 1 et 2</span><span class="ticker-item" aria-hidden="true"><b>23H</b> Transformer ses épreuves en témoignages de victoire</span>
  </div></div></aside>
